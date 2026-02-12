@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.9.1/firebase.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.9.1/firebase-analytics.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8" />
+
+  </head>
+  <body>
+    <div class="container">
+      <div class="info">
+<!--         <h1>Topo Golf!</h1> -->
+        <img src="logo3.png">
+        <p>Welcome to Topo Golf!  Draw topography on the landscape to get the ball to roll from the drop-zone to the hole, collecting the stars along the way!</p>
+      </div>
+      <div id="sketch-holder">
+        <!-- Our sketch will go here! -->
+      </div>
+      <button onclick="updateLevel()">FLATTEN</button>
+      <button onclick="saveCanvas('TopoGolf', 'png')">SCREENSHOT</button>
+      <p onclick="howTo()" style="text-decoration: underline; color: blue; cursor: pointer" >How to play...</p>
+        <ol id="howToPlay">
+          <li>Use the mouse wheel to adjust brush size</li>
+          <li>Click and drag to draw topography</li>
+          <li>Press the space bar while your cursor is within the drop zone to drop the ball. </li>
+          <li>If the ball doesn't roll when dropped then the spot you dropped it was too flat!</li>
+          <li>If the ball goes in the hole without collecting all the stars it doesn't count and you have to shoot again.</li>
+          <li>If you drop the ball on the red crosshair it will drop from the previous spot.</li>
+          <li>The number next to your cursor indicates the elevation at that point</li>
+        </ol>
+    </div>
+    <script src="sketch.js"></script>
+  </body>
+</html>
